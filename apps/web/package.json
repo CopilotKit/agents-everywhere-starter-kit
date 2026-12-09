@@ -2,6 +2,7 @@
   "name": "web",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "scripts": {
     "dev": "node --env-file-if-exists=../../.env ../../node_modules/next/dist/bin/next dev --turbopack -p 3100 -H 127.0.0.1",
     "build": "next build",
@@ -11,8 +12,8 @@
     "check:workplace": "node --env-file-if-exists=../../.env --import tsx scripts/check-workplace.ts"
   },
   "dependencies": {
-    "@copilotkit/react-core": "1.70.1",
-    "@copilotkit/runtime": "1.70.3",
+    "@copilotkit/react-core": "1.92.0",
+    "@copilotkit/runtime": "1.92.0",
     "@openai/agents": "^0.17.2",
     "agent-core": "*",
     "next": "^15.5.0",

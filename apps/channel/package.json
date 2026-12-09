@@ -2,6 +2,7 @@
   "name": "channel",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "The agent, living in a Slack or Teams thread, via CopilotKit Channels.",
   "scripts": {
@@ -11,8 +12,8 @@
     "test": "node --import tsx --test 'src/**/*.test.tsx'"
   },
   "dependencies": {
-    "@copilotkit/channels": "0.9.2",
-    "@copilotkit/runtime": "1.70.3",
+    "@copilotkit/channels": "0.13.0",
+    "@copilotkit/runtime": "1.92.0",
     "agent-core": "*",
     "zod": "^4.1.0"
   }

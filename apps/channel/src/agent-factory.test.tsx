@@ -115,22 +115,10 @@ function appendToolResult(agent: { addMessage: BuiltInAgent["addMessage"] }) {
 }
 
 describe("ChannelRunAgent", () => {
-  it("documents the classic BuiltInAgent same-tick continuation guard and avoids it for channel runs", async () => {
-    const plainModel = delayedToolThenAnswerModel();
-    const plain = builtInAgent(plainModel, "thread_plain");
-
-    try {
-      await plain.runAgent({ tools: [demoTool], context: [] });
-      appendToolResult(plain);
-
-      await assert.rejects(
-        () => plain.runAgent({ tools: [], context: [] }),
-        /Agent is already running\. Call abortRun\(\) first or create a new instance\./,
-      );
-    } finally {
-      plainModel.closeOpenStreams();
-    }
-
+  // With @copilotkit/runtime 1.70, a plain BuiltInAgent rejected a same-tick
+  // continuation with "Agent is already running". With 1.92 it does not, so
+  // this test only checks that channel runs still continue.
+  it("continues a channel run in the same tick after a tool result", async () => {
     const model = delayedToolThenAnswerModel();
     const channelAgent = new ChannelRunAgent(
       (threadId) => builtInAgent(model, threadId),

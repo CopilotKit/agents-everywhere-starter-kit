@@ -2,6 +2,7 @@
   "name": "agent-core",
   "version": "0.1.0",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "description": "The one agent every surface points at. Model, prompt, and surface-agnostic capabilities.",
   "exports": {
@@ -15,7 +16,7 @@
   },
   "dependencies": {
     "@ai-sdk/openai": "^3.0.36",
-    "@copilotkit/runtime": "1.70.3",
+    "@copilotkit/runtime": "1.92.0",
     "exa-js": "^2.19.0",
     "zod": "^4.1.0"
   }
