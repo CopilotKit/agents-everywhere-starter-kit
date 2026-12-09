@@ -24,7 +24,10 @@
     "verify": "npm run typecheck && npm test"
   },
   "overrides": {
-    "@ag-ui/client": "0.0.59"
+    "@ag-ui/client": "1.0.5",
+    "@ai-sdk/provider-utils": {
+      "undici": "^6.29.2"
+    }
   },
   "devDependencies": {
     "@types/node": "^22.10.0",
