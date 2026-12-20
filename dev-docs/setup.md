@@ -52,7 +52,7 @@ npx copilotkit@latest channels add --name my-agent \
 
 1. Complete the platform setup and installation.
 2. Copy the Channel **Code** into `CHANNEL_CODE` in root `.env`.
-3. Create a project-scoped Intelligence API key and set `INTELLIGENCE_API_KEY`.
+3. Create a project-scoped Platform API key and set `INTELLIGENCE_API_KEY`.
 4. Run `npm run dev:slack` to start the Channel listener.
 5. In Slack, `/invite @yourbot`, then mention it inside a thread.
 

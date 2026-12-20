@@ -90,7 +90,7 @@ most likely reason a correct-looking Channel refuses to typecheck.
 Standalone `@copilotkit/channels-ui` / `-slack` / `-teams` / … packages also
 exist and work, but the single umbrella dependency is the documented path.
 
-**This starter's managed Channel requires a CopilotKit Intelligence API key.**
+**This starter's managed Channel requires a CopilotKit Platform API key.**
 The [current Slack docs](https://docs.copilotkit.ai/slack) describe other runner
 and hosting options.
 
